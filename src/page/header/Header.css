@@ -1,0 +1,18 @@
+.navbar{
+    background-color: #343a40;
+}
+.navbar .navbar-brand{
+    color:#fff;
+}
+/*style the navigation link*/
+.navbar .nav-link{
+    color:#fff !important;
+    text-decoration: none !important;
+    margin-right: 0;
+}
+/*add media query for small screen */
+@media(max-width:576px){
+    .navbar .nav-link{
+        margin-right: 0;
+    }
+}
